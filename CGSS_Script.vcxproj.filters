@@ -1,0 +1,429 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="资源文件\PNG">
+      <UniqueIdentifier>{7fd139ac-6795-4da2-a820-d29f52f1a621}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件\GIF">
+      <UniqueIdentifier>{2a55b8d3-36e8-43c2-a1c9-021cfd1c916c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件\AS">
+      <UniqueIdentifier>{a057d833-70ba-4847-a11a-9482d1063d73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件\AS\cs">
+      <UniqueIdentifier>{a9873a20-666c-4717-a880-5f1106eceba1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件\AS\de">
+      <UniqueIdentifier>{679b2967-09e7-473f-a785-899a62586ac5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件\AS\es">
+      <UniqueIdentifier>{9ffeb5db-677d-4bd2-8a1e-e606f3ffc29d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="资源文件\AS\fr">
+      <UniqueIdentifier>{8fab1bb9-6807-4da1-bdf5-0fc1a962d07e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMake">
+      <UniqueIdentifier>{50bc3b13-beca-4500-8359-9f44e10a8f70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Mordword">
+      <UniqueIdentifier>{a6340742-80e5-4783-9614-e9aa1cb26990}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="dev\hand\acb.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\auto_updata.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\browse.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\cg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\check_update.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\CLI.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\cysp_convert.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\data.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\download.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\GBKswapUTF8.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\lookup_table.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\net.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\paper.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\preview.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\spine_catalog.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\spine_convert.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\sqlite3.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\sqlite3ext.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\stage_map.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\sticker.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\texture_merge.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\unpack.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\hand\util.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="dev\lib\miniz\miniz.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CGSS_Mode_View.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dev\src\acb.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\auto_updata.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\browse.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\cg.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\check_update.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\CLI.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\cysp_convert.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\download.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\GBKswapUTF8.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_3d.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_action.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_card.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_chart.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_common.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_main.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_song.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_spine.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_stage.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\lookup_voice.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\main.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\lib\miniz\miniz.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\net.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\paper.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\preview.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\spine_catalog.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\spine_convert.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\sqlite3.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\stage_map.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\sticker.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\texture_merge.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\unpack.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\unpack_fbx.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\unpack_res.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dev\src\util.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="CGSS_Mode_View.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="dev\PNG\QQ20260819-164813.png">
+      <Filter>资源文件\PNG</Filter>
+    </Image>
+    <Image Include="dev\PNG\QQ20260819-165410.png">
+      <Filter>资源文件\PNG</Filter>
+    </Image>
+    <Image Include="dev\PNG\QQ20260819-165552.png">
+      <Filter>资源文件\PNG</Filter>
+    </Image>
+    <Image Include="dev\PNG\QQ20260819-165845.png">
+      <Filter>资源文件\PNG</Filter>
+    </Image>
+    <Image Include="dev\PNG\QQ20260819-170325.png">
+      <Filter>资源文件\PNG</Filter>
+    </Image>
+    <Image Include="dev\PNG\QQ20260819-172154.png">
+      <Filter>资源文件\PNG</Filter>
+    </Image>
+    <Image Include="dev\GIF\CGSS_SPACSkeltonN_pause_000_00_4_324x480.gif">
+      <Filter>资源文件\GIF</Filter>
+    </Image>
+    <Image Include="dev\GIF\CGSS_SPACSkeltonN_pause_000_00_4_330x480.gif">
+      <Filter>资源文件\GIF</Filter>
+    </Image>
+    <Image Include="dev\GIF\查找MV.gif">
+      <Filter>资源文件\GIF</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="dev\Md\记录.md">
+      <Filter>Mordword</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.deps.json">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.dll.config">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.exe">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.runtimeconfig.json">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.FBXWrapper.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.deps.json">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.dll.config">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.exe">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.runtimeconfig.json">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.PInvoke.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.Utility.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Keys.json">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\MessagePack.Annotations.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\MessagePack.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Microsoft.NET.StringTools.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Mono.Cecil.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Mono.Cecil.Mdb.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Mono.Cecil.Pdb.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Mono.Cecil.Rocks.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Newtonsoft.Json.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Audio.OpenAL.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Compute.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Core.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Graphics.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Input.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Mathematics.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Windowing.Common.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Windowing.Desktop.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.Windowing.GraphicsLibraryFramework.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\OpenTK.WinForms.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\SharpGen.Runtime.COM.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\SharpGen.Runtime.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\SixLabors.Fonts.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\SixLabors.ImageSharp.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\SixLabors.ImageSharp.Drawing.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\System.CommandLine.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\System.Configuration.ConfigurationManager.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\System.Diagnostics.EventLog.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\System.Security.Cryptography.ProtectedData.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Texture2DDecoderWrapper.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Vortice.D3DCompiler.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Vortice.DirectX.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\Vortice.Mathematics.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\ZstdSharp.dll">
+      <Filter>资源文件\AS</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\cs\System.CommandLine.resources.dll">
+      <Filter>资源文件\AS\cs</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\de\System.CommandLine.resources.dll">
+      <Filter>资源文件\AS\de</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\es\System.CommandLine.resources.dll">
+      <Filter>资源文件\AS\es</Filter>
+    </None>
+    <None Include="dev\lib\AssetStudio\fr\System.CommandLine.resources.dll">
+      <Filter>资源文件\AS\fr</Filter>
+    </None>
+    <None Include="dev\CMakeSettings.json">
+      <Filter>CMake</Filter>
+    </None>
+    <None Include="dev\README.md">
+      <Filter>Mordword</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="dev\Md\README.txt">
+      <Filter>Mordword</Filter>
+    </Text>
+    <Text Include="dev\CMakeLists.txt">
+      <Filter>CMake</Filter>
+    </Text>
+  </ItemGroup>
+</Project>

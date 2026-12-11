@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{ac2ccece-3166-40a0-b2a3-4664bc928ad2}</ProjectGuid>
+    <RootNamespace>CGSSScript</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <IntDir>$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <LocalDebuggerWorkingDirectory>$(OutDir)</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)dev\lib;$(VULKAN_SDK)\Include;D:\GLM\glm-1.0.3\glm;D:\GLFW\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <PreprocessorDefinitions>CGSS_EMBED_CHECK_UPDATE;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>winhttp.lib;gdiplus.lib;pathcch.lib;ws2_32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <PerUserRedirection Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</PerUserRedirection>
+      <AdditionalLibraryDirectories Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(VULKAN_SDK)/Lib;D:/GLFW/lib-vc2026;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <PerUserRedirection Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</PerUserRedirection>
+      <AdditionalLibraryDirectories Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(VULKAN_SDK)/Lib;D:/GLFW/lib-vc2026;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="CGSS_Mode_View.h" />
+    <ClInclude Include="dev\hand\acb.h" />
+    <ClInclude Include="dev\hand\auto_updata.h" />
+    <ClInclude Include="dev\hand\browse.h" />
+    <ClInclude Include="dev\hand\cg.h" />
+    <ClInclude Include="dev\hand\check_update.h" />
+    <ClInclude Include="dev\hand\CLI.h" />
+    <ClInclude Include="dev\hand\cysp_convert.h" />
+    <ClInclude Include="dev\hand\data.h" />
+    <ClInclude Include="dev\hand\download.h" />
+    <ClInclude Include="dev\hand\GBKswapUTF8.h" />
+    <ClInclude Include="dev\hand\lookup_table.h" />
+    <ClInclude Include="dev\hand\net.h" />
+    <ClInclude Include="dev\hand\paper.h" />
+    <ClInclude Include="dev\hand\preview.h" />
+    <ClInclude Include="dev\hand\spine_catalog.h" />
+    <ClInclude Include="dev\hand\spine_convert.h" />
+    <ClInclude Include="dev\hand\sqlite3.h" />
+    <ClInclude Include="dev\hand\sqlite3ext.h" />
+    <ClInclude Include="dev\hand\stage_map.h" />
+    <ClInclude Include="dev\hand\sticker.h" />
+    <ClInclude Include="dev\hand\texture_merge.h" />
+    <ClInclude Include="dev\hand\unpack.h" />
+    <ClInclude Include="dev\hand\util.h" />
+    <ClInclude Include="dev\lib\miniz\miniz.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CGSS_Mode_View.cpp" />
+    <ClCompile Include="dev\src\acb.c" />
+    <ClCompile Include="dev\src\auto_updata.c" />
+    <ClCompile Include="dev\src\browse.c" />
+    <ClCompile Include="dev\src\cg.c" />
+    <ClCompile Include="dev\src\check_update.c" />
+    <ClCompile Include="dev\src\CLI.c" />
+    <ClCompile Include="dev\src\cysp_convert.c" />
+    <ClCompile Include="dev\src\download.c" />
+    <ClCompile Include="dev\src\GBKswapUTF8.c" />
+    <ClCompile Include="dev\src\lookup_3d.c" />
+    <ClCompile Include="dev\src\lookup_action.c" />
+    <ClCompile Include="dev\src\lookup_card.c" />
+    <ClCompile Include="dev\src\lookup_chart.c" />
+    <ClCompile Include="dev\src\lookup_common.c" />
+    <ClCompile Include="dev\src\lookup_main.c" />
+    <ClCompile Include="dev\src\lookup_song.c" />
+    <ClCompile Include="dev\src\lookup_spine.c" />
+    <ClCompile Include="dev\src\lookup_stage.c" />
+    <ClCompile Include="dev\src\lookup_voice.c" />
+    <ClCompile Include="dev\src\main.c" />
+    <ClCompile Include="dev\lib\miniz\miniz.c" />
+    <ClCompile Include="dev\src\net.c" />
+    <ClCompile Include="dev\src\paper.c" />
+    <ClCompile Include="dev\src\preview.c" />
+    <ClCompile Include="dev\src\spine_catalog.c" />
+    <ClCompile Include="dev\src\spine_convert.c" />
+    <ClCompile Include="dev\src\sqlite3.c" />
+    <ClCompile Include="dev\src\stage_map.c" />
+    <ClCompile Include="dev\src\sticker.c" />
+    <ClCompile Include="dev\src\texture_merge.cpp" />
+    <ClCompile Include="dev\src\unpack.c" />
+    <ClCompile Include="dev\src\unpack_fbx.c" />
+    <ClCompile Include="dev\src\unpack_res.c" />
+    <ClCompile Include="dev\src\util.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="dev\GIF\CGSS_SPACSkeltonN_pause_000_00_4_324x480.gif" />
+    <Image Include="dev\GIF\CGSS_SPACSkeltonN_pause_000_00_4_330x480.gif" />
+    <Image Include="dev\GIF\查找MV.gif" />
+    <Image Include="dev\PNG\QQ20260819-164813.png" />
+    <Image Include="dev\PNG\QQ20260819-165410.png" />
+    <Image Include="dev\PNG\QQ20260819-165552.png" />
+    <Image Include="dev\PNG\QQ20260819-165845.png" />
+    <Image Include="dev\PNG\QQ20260819-170325.png" />
+    <Image Include="dev\PNG\QQ20260819-172154.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="dev\CMakeSettings.json" />
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.deps.json">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.dll.config">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.exe">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.CLI.runtimeconfig.json">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.FBXWrapper.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.deps.json">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.dll.config">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.exe">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.GUI.runtimeconfig.json">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.PInvoke.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\AssetStudio.Utility.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\cs\System.CommandLine.resources.dll" />
+    <None Include="dev\lib\AssetStudio\de\System.CommandLine.resources.dll" />
+    <None Include="dev\lib\AssetStudio\es\System.CommandLine.resources.dll" />
+    <None Include="dev\lib\AssetStudio\fr\System.CommandLine.resources.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\Keys.json">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\MessagePack.Annotations.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\MessagePack.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\Microsoft.NET.StringTools.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\Mono.Cecil.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\Mono.Cecil.Mdb.dll">
+      <DeploymentContent>false</DeploymentContent>
+    </None>
+    <None Include="dev\lib\AssetStudio\Mono.Cecil.Pdb.dll" />
+    <None Include="dev\lib\AssetStudio\Mono.Cecil.Rocks.dll" />
+    <None Include="dev\lib\AssetStudio\Newtonsoft.Json.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Audio.OpenAL.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Compute.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Core.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Graphics.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Input.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Mathematics.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Windowing.Common.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Windowing.Desktop.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.Windowing.GraphicsLibraryFramework.dll" />
+    <None Include="dev\lib\AssetStudio\OpenTK.WinForms.dll" />
+    <None Include="dev\lib\AssetStudio\SharpGen.Runtime.COM.dll" />
+    <None Include="dev\lib\AssetStudio\SharpGen.Runtime.dll" />
+    <None Include="dev\lib\AssetStudio\SixLabors.Fonts.dll" />
+    <None Include="dev\lib\AssetStudio\SixLabors.ImageSharp.dll" />
+    <None Include="dev\lib\AssetStudio\SixLabors.ImageSharp.Drawing.dll" />
+    <None Include="dev\lib\AssetStudio\System.CommandLine.dll" />
+    <None Include="dev\lib\AssetStudio\System.Configuration.ConfigurationManager.dll" />
+    <None Include="dev\lib\AssetStudio\System.Diagnostics.EventLog.dll" />
+    <None Include="dev\lib\AssetStudio\System.Security.Cryptography.ProtectedData.dll" />
+    <None Include="dev\lib\AssetStudio\Texture2DDecoderWrapper.dll" />
+    <None Include="dev\lib\AssetStudio\Vortice.D3DCompiler.dll" />
+    <None Include="dev\lib\AssetStudio\Vortice.DirectX.dll" />
+    <None Include="dev\lib\AssetStudio\Vortice.Mathematics.dll" />
+    <None Include="dev\lib\AssetStudio\ZstdSharp.dll" />
+    <None Include="dev\Md\记录.md" />
+    <None Include="dev\README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="dev\CMakeLists.txt" />
+    <Text Include="dev\Md\README.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <Target Name="CopyCGSSRuntimeFiles" AfterTargets="Build">
+    <ItemGroup>
+      <SpinePreviewFiles Include="$(ProjectDir)dev\src\spine_preview\**\*.*" />
+      <AssetStudioFiles Include="$(ProjectDir)dev\lib\AssetStudio\**\*.*" />
+      <BlenderScripts Include="$(ProjectDir)dev\script\PY\cgss_apply_textures.py;$(ProjectDir)dev\script\PY\cgss_anim_to_shapekeys.py" />
+      <ManifestFiles Include="$(ProjectDir)dev\lib\manifest_*.db" />
+      <RuntimeDependencyFiles Include="$(ProjectDir)dev\lib\dependencies\**\*" />
+    </ItemGroup>
+    <MakeDir Directories="$(OutDir)spine_preview;$(OutDir)AssetStudio" />
+    <Copy SourceFiles="@(SpinePreviewFiles)" DestinationFiles="@(SpinePreviewFiles->'$(OutDir)spine_preview\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(AssetStudioFiles)" DestinationFiles="@(AssetStudioFiles->'$(OutDir)AssetStudio\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(BlenderScripts)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ManifestFiles)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" Condition="'@(ManifestFiles)' != ''" />
+    <Copy SourceFiles="@(RuntimeDependencyFiles)" DestinationFiles="@(RuntimeDependencyFiles->'$(OutDir)%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" Condition="'@(RuntimeDependencyFiles)' != ''" />
+    <Copy SourceFiles="$(ProjectDir)dev\lib\master.mdb" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" Condition="Exists('$(ProjectDir)dev\lib\master.mdb')" />
+    <Copy SourceFiles="$(ProjectDir)dev\lib\master.mdb.sync" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" Condition="Exists('$(ProjectDir)dev\lib\master.mdb.sync')" />
+    <Copy SourceFiles="$(ProjectDir)dev\lib\stage_live_map.csv" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" Condition="Exists('$(ProjectDir)dev\lib\stage_live_map.csv')" />
+    <Copy SourceFiles="$(ProjectDir)dev\lib\ffmpeg\ffmpeg.exe" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" Condition="Exists('$(ProjectDir)dev\lib\ffmpeg\ffmpeg.exe')" />
+  </Target>
+</Project>

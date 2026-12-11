@@ -1,67 +1,19 @@
-# 构建产物
-/build*/
-/out/
-CMakeCache.txt
-CMakeFiles/
-cmake_install.cmake
-compile_commands.json
-Makefile
-*.o
+﻿.vs/
+build/
+build_*/
+out/
+x64/
+x86/
+Debug/
+Release/
+*.ipch
+*.VS.db
+*.pdb
 *.obj
-CGSS_Script.exe
-*.bat
-!pack_release.bat
-updata.zip
+*.exe
 
-# 游戏数据库（需自行获取，不入库）
-*.mdb
-*.db
-/master.mdb.sync
-/master.mdb.update
-/master.mdb.lz4
-/master.mdb.rollback.*
-/manifest_*.db.pending
-/manifest_*.db.lz4
+CGSS_Script/
+n*.user
 
-# 运行/下载/解包产物
-/CGSS_DOWN/
-/AssetStudio_out/
-/fbx导出对比/
-/updata/
-
-# 第三方二进制（Release 附件提供，不入库）
-/AssetStudio/
-/x64/
-/x86/
-acb2wavs.exe
-ffmpeg.exe
-*.dll
-
-# 发布包
-/release/
-
-# Python
-__pycache__/
-*.pyc
-
-# 系统/编辑器
-.DS_Store
-Thumbs.db
-.vscode/
-/.vs/
-/CMakeSettings.json
-
-# 本地翻译资源与设备备份
-/translation-device-backups/
-/translation-direct-replace/
-/translation-patches/
-/translation-resources/
-
-# 本地 APK 分析数据；保留可复用脚本
-apk-analysis/
-
-# 本地文档（master_mdb 手册 / cysp 说明等，不随发布上传）
-docs/
-cysp_convert.c
-cysp_convert.h
-master.mdb-journal
+*.user
+dev/lib/

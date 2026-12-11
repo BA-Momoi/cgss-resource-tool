@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CGSS_Script.vcxproj" Id="ac2ccece-3166-40a0-b2a3-4664bc928ad2" />
+  <Project Path="CheckUpdate.vcxproj" Id="76d3363f-1e27-4bb6-96b3-a6c5a60dc625" />
+  <Project Path="USM.vcxproj" Id="3c8cc93b-c102-4a9b-a1a5-1d132f6e3b19" />
+</Solution>
