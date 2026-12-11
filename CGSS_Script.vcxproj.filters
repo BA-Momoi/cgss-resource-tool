@@ -114,9 +114,6 @@
     <ClInclude Include="dev\lib\miniz\miniz.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="CGSS_Mode_View.h">
-      <Filter>头文件</Filter>
-    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="dev\src\acb.c">
@@ -219,9 +216,6 @@
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="dev\src\util.c">
-      <Filter>源文件</Filter>
-    </ClCompile>
-    <ClCompile Include="CGSS_Mode_View.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
@@ -411,19 +405,13 @@
     <None Include="dev\lib\AssetStudio\fr\System.CommandLine.resources.dll">
       <Filter>资源文件\AS\fr</Filter>
     </None>
-    <None Include="dev\CMakeSettings.json">
-      <Filter>CMake</Filter>
-    </None>
-    <None Include="dev\README.md">
+    <None Include="README.md">
       <Filter>Mordword</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
     <Text Include="dev\Md\README.txt">
       <Filter>Mordword</Filter>
-    </Text>
-    <Text Include="dev\CMakeLists.txt">
-      <Filter>CMake</Filter>
     </Text>
   </ItemGroup>
 </Project>

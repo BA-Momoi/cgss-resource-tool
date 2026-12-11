@@ -158,7 +158,6 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClInclude Include="CGSS_Mode_View.h" />
     <ClInclude Include="dev\hand\acb.h" />
     <ClInclude Include="dev\hand\auto_updata.h" />
     <ClInclude Include="dev\hand\browse.h" />
@@ -185,7 +184,6 @@
     <ClInclude Include="dev\lib\miniz\miniz.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="CGSS_Mode_View.cpp" />
     <ClCompile Include="dev\src\acb.c" />
     <ClCompile Include="dev\src\auto_updata.c" />
     <ClCompile Include="dev\src\browse.c" />
@@ -233,7 +231,6 @@
     <Image Include="dev\PNG\QQ20260819-172154.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="dev\CMakeSettings.json" />
     <None Include="dev\lib\AssetStudio\AssetStudio.CLI.deps.json">
       <DeploymentContent>false</DeploymentContent>
     </None>
@@ -328,10 +325,9 @@
     <None Include="dev\lib\AssetStudio\Vortice.Mathematics.dll" />
     <None Include="dev\lib\AssetStudio\ZstdSharp.dll" />
     <None Include="dev\Md\记录.md" />
-    <None Include="dev\README.md" />
+    <None Include="README.md" />
   </ItemGroup>
   <ItemGroup>
-    <Text Include="dev\CMakeLists.txt" />
     <Text Include="dev\Md\README.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
