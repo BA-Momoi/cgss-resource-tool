@@ -1,15 +1,14 @@
 # CGSS 资源工具（CGSS Resource Tool）
+<u> 此分支目前为开发阶段 </u>
 
 CGSS（偶像大师 灰姑娘女孩 星光舞台）资源查询、下载、解包、预览一体化工具
 
 
-C 编写
+C/C++ 编写
 > [!IMPORTANT]
-> 完整发布包已附带 AssetStudio 和 .NET 7 运行时；无需额外安装 .NET
+> Release已附带 AssetStudio 和 .NET 7 运行时；无需额外安装 .NET
 > 游戏相关资源及内容的著作权归 BANDAI NAMCO Entertainment Inc. 所有
 > 本工具仅用于学习交流，请勿用于商业用途；下载、解包的内容请在 24 小时内删除
-
-##### 其实傻不傻瓜式我也不知道，我尽量做的简单了
 
 ---
 
@@ -28,7 +27,7 @@ C 编写
 ### 1. 资源查找与下载
 - 预设CG/2DMV/3D模型/2D小人(Spine模型)/歌曲/谱面/卡面图片/动态卡面(Spine动画)
   角色语言&文本/3D舞台/3DMV角色动作/游戏插画贴纸/BGM 等下载
-  ![卡面界面](PNG/卡面界面.png)
+  ![卡面界面](dev/PNG/卡面界面.png)
   <u>图片为在"卡面"搜索"凪"</u>
 - 支持自定义搜索
 - 下载完成后自动导出支持的资源。此前下载的资源可从下载菜单选择「补处理已下载资源」。
@@ -53,7 +52,7 @@ C 编写
 - 混合模式按 Spine 规则模拟（normal / additive / multiply / screen）
 - 默认 WebGL 渲染；不可用时回退 canvas 2D + 2 倍超采样
 - 导出 MP4/GIF
--![卯月](GIF/CGSS_SPACSkeltonN_pause_000_00_4_324x480.gif) ![凪](GIF/CGSS_SPACSkeltonN_pause_000_00_4_330x480.gif)
+-![卯月](dev/GIF/CGSS_SPACSkeltonN_pause_000_00_4_324x480.gif) ![凪](dev/GIF/CGSS_SPACSkeltonN_pause_000_00_4_330x480.gif)
 - <u>GIF导出示例</u>
 
 ### 3. USM/CG 手动解包
@@ -151,8 +150,8 @@ CGSS_Script.exe --auto-update
 - 网页预览UI更新.增加通用动作,角色间可互套动作,支持导出GIF
 - 一部分小改动
 - <u>动作互套,GIF导出示例(SPACSkeltonN_pause_000_00_4)</u>
-![卯月](GIF/CGSS_SPACSkeltonN_pause_000_00_4_324x480.gif)
-![凪](GIF/CGSS_SPACSkeltonN_pause_000_00_4_330x480.gif)
+![卯月](dev/GIF/CGSS_SPACSkeltonN_pause_000_00_4_324x480.gif)
+![凪](dev/GIF/CGSS_SPACSkeltonN_pause_000_00_4_330x480.gif)
 
 ### v1.7(2026-10-7)
 - 新增传参(试验版)
